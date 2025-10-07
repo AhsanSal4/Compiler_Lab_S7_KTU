@@ -1,0 +1,34 @@
+OUTPUT:
+
+Enter number of states: 5
+Enter number of input symbols: 2
+Enter input symbols: ab
+
+Enter transition table (use 0 for no transition):
+Example format:
+State a b
+0 2 3
+1 2 1
+
+State 0: 2 3
+State 1: 2 4
+State 2: 2 3
+State 3: 2 5
+State 4: 2 3
+Enter number of final states: 1
+Enter final states (space-separated, 0-based indices): 4
+
+Minimized DFA has 4 states.
+State mapping:
+0 -> A
+1 -> B
+2 -> A
+3 -> C
+4 -> D
+
+Minimized DFA Transition Table:
+State	a	b	
+A	B	A	
+B	B	C	
+C	B	D	
+D	B	A	

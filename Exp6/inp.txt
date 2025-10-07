@@ -1,0 +1,5 @@
+float pi=22/7;
+float c,b;
+c=pi;
+b=c+pi;
+

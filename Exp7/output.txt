@@ -1,0 +1,6 @@
+OP	O1	O2	RES
+*	a	b	t1
+=	6	#	a
+*	a	b	t2
++	t1	c	t3
+-	t3	t2	t5
